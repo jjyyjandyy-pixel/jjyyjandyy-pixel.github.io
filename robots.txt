@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jjyyjandyy-pixel.github.io/sitemap.xml
