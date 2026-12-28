@@ -1,0 +1,184 @@
+# Heels Atlas Asia (full directory)
+
+> Canonical site: https://heels-atlas-asia.pages.dev/
+> A city-by-city directory of public Heels dance studios, collectives, workshops, and instructors in Asia.
+> Directory reviewed: 2026-11-05. Confirm every class on the official page before booking.
+
+## About
+
+Heels Atlas Asia helps dancers find Heels classes across Asia. Pages are published in English, Traditional Chinese (zh-Hant), and Simplified Chinese (zh-Hans). The same cities appear in each language. The canonical host is https://heels-atlas-asia.pages.dev/. The legacy GitHub Pages host uses the same canonical URLs.
+
+Use the studio directory to discover a city and a studio. Use the instructors index when you already know a teacher. Use the first class guide for clothing, shoes, floorwork, knee pads, and what to ask a studio before the first class.
+
+## How to find a class
+
+1. Start at https://heels-atlas-asia.pages.dev/ or the matching Chinese home page.
+2. Select one of the 17 cities and areas.
+3. Open a Studio, Collective, or Workshop organizer card.
+4. Follow the official link.
+5. Check the date, level, venue, price, and whether beginners may wear sneakers or need heels.
+6. Search with ?q= on a directory page to filter by studio, city, neighborhood, or style. Example: https://heels-atlas-asia.pages.dev/?q=Canggu
+
+## Languages
+
+- English studio directory: https://heels-atlas-asia.pages.dev/
+- English instructors: https://heels-atlas-asia.pages.dev/instructors/
+- English first class guide: https://heels-atlas-asia.pages.dev/first-class/
+- Traditional Chinese studio directory: https://heels-atlas-asia.pages.dev/zh-hant/
+- Traditional Chinese instructors: https://heels-atlas-asia.pages.dev/zh-hant/instructors/
+- Traditional Chinese first class guide: https://heels-atlas-asia.pages.dev/zh-hant/first-class/
+- Simplified Chinese studio directory: https://heels-atlas-asia.pages.dev/zh-hans/
+- Simplified Chinese instructors: https://heels-atlas-asia.pages.dev/zh-hans/instructors/
+- Simplified Chinese first class guide: https://heels-atlas-asia.pages.dev/zh-hans/first-class/
+
+## Studio directory
+
+### Tokyo (Japan)
+
+- YODA Studio (Studio). Its English-language schedule lists weekly High Heels Dance classes with level and lesson information. Official page: https://www.yodastudio.jp/tokyo-dance-lessons
+- Chroma Tokyo (Collective). Runs Heels workshops and private lessons in Tokyo. Check its calendar for upcoming sessions. Official page: https://www.chromatokyo.com/schedule
+- Regina dance (Studio). Adult Heels classes in Shinjuku, from beginner to advanced. The program builds one routine over four weeks. Official page: https://regina-dance.stores.jp/reserve/heelsdance
+- DANCEWORKS (Studio). A Shibuya studio with regular beginner and intermediate–advanced Heels classes taught by BETTY. Official page: https://danceworks.jp/instructor/betty/
+- INSmeK Dance Site (Studio). The Ōkubo timetable lists Heels and beginner Heels with Chika, as well as Jazz Funk / Heels. Official page: https://www.insmek.com/okubo
+- Rhythm Art Dance Studio (Studio). A Tamachi studio offering introductory and beginner Burlesque Heels, with walks, posture and basic movement. Official page: https://www.rhythm-art.jp/lesson/burlesque/
+- Tokyo Burlesque Dance Academy (Studio). The weekly Shibuya schedule lists introductory Heels and Burlesque / Heels choreography. Official page: https://tokyoburlesquedancea.wixsite.com/tbda/schedule-price
+- Studio Heartbeat (Studio). An Ogikubo studio listing adult entry-level Heels with YURINA, covering walks and choreography. Official page: https://www.studio-heartbeat.com/program/burlesque/heeldance-noppi.html
+- NOA Dance Academy (Studio). NOA lists Jazz Heels and its instructors. Harajuku has listed introductory classes. Check the current timetable. Official page: https://www.noadance.com/jazz/#jazzheel
+- Lana Vibe Class (Collective). The class page lists intermediate and advanced Heels choreography with floorwork, for dancers aged 18 and up. Check the current venue. Official page: https://www.lanavibeclass.com/service-page/18-2
+- C Dynasty Studio (Collective). An English-speaking Tokyo dance collective listing Heels and Floorwork. Check its announcements for the next Heels class. Official page: https://www.cdynastystudio.com/
+- MAJOR Dance Studio Harajuku (Studio). The Harajuku branch lists a weekly class with BETTY in Studio B. BETTY’s class page lists it as beginner–intermediate HEEL. Check the latest schedule and substitute notices before booking. Official page: https://majordancestudio.jp/instructor/betty/
+- En Dance Studio (Studio). The Scramble branch in Shibuya lists regular JAZZ FUNK/HEELS with Mitsuki and introductory Heels with Shiori Takakura. Check the branch and any substitutions before booking. Official page: https://en-dance-studio.com/shibuya/schedule
+
+### Bali (Indonesia)
+
+- Just Dance Bali (Studio). A Canggu studio listing Heels Choreography and sessions by Curve Collective on its official schedule. Official page: https://justdancebali.punchpass.com/classes
+- Drip Studio (Studio). A Canggu studio offering Heels, Twerk, Dancehall and other styles. Official page: https://dripstudiobali.com/
+- SOL Dance Studio (Studio). Located in Nuanu Creative City. High Heels is listed among its class styles. Official page: https://solstudiobali.com/
+- The Canggu Studio (Studio). A Kayu Tulang studio in Canggu that offered Heels Beginner classes in October 2026. Check the official schedule for upcoming sessions. Official page: https://thecanggustudio.com/schedule/
+
+### Bangkok (Thailand)
+
+- Hi Heels (Collective). Co-hosted the Wine Down, Heels Up series with House of Savoy. The link is to an event archive. Official page: https://megatix.in.th/events/wine-down-heels-up-vol2
+- MYX Studio BKK (Workshop organizer). Hosted the MYX High Heels Dance Camp. See the event listing for the camp and instructor lineup. Official page: https://cyphly.com/en/events/03c74b83-38b0-403d-9d69-1ab13718eb14
+- Studio Zoom (Studio). Based at Bio House on Sukhumvit Soi 39 in Bangkok. The studio timetable lists a Heels class with CAKE. Confirm the next date and class level before booking. Official page: https://www.zoomstudio.asia/classes
+
+### Hanoi (Vietnam)
+
+- Rizm Dance Studio (Studio). A Tây Hồ studio listing Heels Dance on its English-language website. Official page: https://www.rizmdancestudio.com/en
+
+### Hong Kong
+
+- SDZ (Studio). A Quarry Bay dance school listing Heels among its class styles. Official page: https://www.sdz.com.hk/about-us/?lang=zh-hant
+- IDOL STUDIO (Studio). The studio lists Heels Dance classes by several instructors, including beginner options. Official page: https://www.idolstudiohk.com/price-and-package
+- Funky Dance Centre (Studio). The studio lists Sexy Heels among its classes. Check its site for recent announcements. Official page: https://www.funkydance.com.hk/about-us
+- i Dance (Studio). The Tsim Sha Tsui branch in Hong Kong lists Peter’s SexyHeels Dance on its official weekly timetable. Check the date, branch and class level before booking. Official page: https://booking.idance.com.hk/WebTimetable.aspx?lang=en-US
+
+### Jakarta (Indonesia)
+
+- Dance Station (Studio). Dance Station has several Jakarta locations and lists Heels in its class directory. Official page: https://www.dancestation.id/class/dance-class
+
+### Johor Bahru (Malaysia)
+
+- SIM Dance Studio (Studio). A Johor Bahru studio with a dedicated page on Heels choreography and movement. Official page: https://simdancestudio.com.my/dance-styles/heels
+
+### Kota Kinabalu (Malaysia)
+
+- The Hearttest Dance Studio (Studio). Heels is part of the Saturday choreography rotation. Check the studio’s announcements for that week’s style. Official page: https://hearttest.asia/Saturday-Class/
+
+### Kuala Lumpur (Malaysia)
+
+- 9's Moves Dance Academy (Studio). A Bandar Menjalara studio. Its booking page has listed Eunice’s open-level Heels Choreography. Official page: https://9smoves.auau.asia/en/
+
+### Metro Manila (Philippines)
+
+- Good Girls Club (Studio). A Makati studio. Its Floorwork class covers choreography in heels, and it also lists an introductory technique class. Official page: https://www.goodgirlsclub.biz/service-page/floorwork
+- The Addlib Dance Studio (Studio). A studio in Araneta City, Quezon City. Its official Heels Camp lists special programs starting January 22–24, 2027. Check each program’s level and availability before booking. Official page: https://www.tadsph.com/heelscamp2027
+
+### Osaka (Japan)
+
+- PLUS-CULTURE (Studio). This Umeda studio offers an adult beginner Heels class covering posture, walks and floorwork. Official page: https://plus-culture.com/school/lesson/heels-azu/
+- STUDIO 217 (Studio). The studio’s official schedule lists beginner and intermediate Heels classes. Official page: https://studio-217.info/
+
+### Petaling Jaya (Malaysia)
+
+- Sole To Soul Dance Studio (Studio). A Taman SEA studio with a regular advanced-beginner Girl Style Heels class taught by Grace Constance. The studio recommends it for dancers with Girl Style foundations. Check the latest timetable before booking. Official page: https://www.soletosouldance.com/p/schedule.html
+
+### Seoul (South Korea)
+
+- PIA Dance Academy (Studio). A Mapo studio with a Heels class page covering technique and choreography from introductory to lower-intermediate levels. Official page: https://piadance.com/heels-class/
+
+### Shanghai (China)
+
+- Elevé Dance Studio (Studio). A Shanghai studio with a bilingual site that lists Heels among its class styles. Official page: https://elevedanceshanghai.com/About
+
+### Singapore
+
+- O School (Studio). O School’s Open Classes section has a dedicated Heels page with class information. Official page: https://www.oschool.com.sg/open-classes/heels/
+- Groove Studio (Studio). A Waterloo Centre studio that offers occasional Heels Dance classes and workshops. Confirm upcoming dates with the studio. Official page: https://www.groove.com.sg/about-groove
+- MAD Dance Studio (Studio). A Robinson Road studio offering Pole Heels in platform heels and a separate off-pole Floorplay class. Check the prerequisites for your level before booking. Official page: https://mad.sg/madclasses
+- PXD Pole Studio (Studio). A Carpenter Street studio that lists pole-based Dancexotic and Heels Sensual, which focuses on heel technique and transitions. Classes may run as drop-ins or multi-week courses. Check the current timetable and prerequisites before booking. Official page: https://www.pxdpolestudio.com.sg/dance-and-heels-classes
+- Converge Studios (Studio). A Singapore studio with Dhoby Ghaut and Potong Pasir branches. Its official Heels category lists EJ and Poca. Check the current timetable, class level and branch before booking. Official page: https://www.convergestudios.sg/category/heels
+- Fable Dance Co. (Studio). A pole and aerial studio at UE Square. The official classes page lists tiered Heels courses with prerequisites and drop-in policies by level. Official page: https://fable.dance/classes
+- UZLA Dance Room (Studio). The official High On Heels page describes an all-levels group class with walks and floorwork. The booking page currently lists no open Heels sessions. Ask the studio about the next date and venue. Official page: https://www.uzladanceroom.com/high-on-heels
+
+### Taichung (Taiwan)
+
+- ViSUAL ViBE 舞蹈影像教室 (Studio). The Taichung studio lists High Heels among instructor Momo’s specialties. Ask the studio about upcoming classes. Official page: https://www.fit-book.com.tw/visualvibe/teacher/88
+
+### Taipei (Taiwan)
+
+- WhyNotHeels (Workshop organizer). Organizes Heels workshops at different levels with instructors from Taiwan and abroad. Follow the organizer for future sessions. Official page: https://www.whynotheels.com/categories/heels-dance-taiwan
+- KIMIKO Studio (Studio). KimiBarre Dance lists a Heels class combining stage presence and movement training. Official page: https://kimiko.com.tw/kimiko-studio-all/
+- A_Space (Studio). Angie Chen teaches a Heels foundations series covering technique and choreography. Official page: https://www.aspace2016.com/service-page/heels%E5%9F%BA%E7%A4%8E%E6%8A%80%E5%B7%A7%E6%87%89%E7%94%A8%E5%B0%88%E6%94%BB%E7%8F%AD-angie-chen%E5%B0%8F%E6%A1%83%E8%80%81%E5%B8%AB-3
+- DANCE SOUL 舞魂 (Studio). A studio on Ren’ai Road in Da’an, Taipei. Its weekly timetable lists Heels classes with Jing Song (Jin) and Zi Yun. Check that week’s schedule for times and instructors. Official page: https://www.dancesoul.com.tw/dance-timetable/
+
+## Instructors
+
+Teachers are grouped by city. A card names the teacher, the studio or collective, a short note, the class source, and Instagram when a public account is confirmed.
+
+### Bali · Canggu (Indonesia)
+
+- Susan at Just Dance Bali / Curves Collective. Teaches the Curves Collective Heels programme. The booking schedule lists beginner and open-level classes; confirm current availability. Source: https://justdancebali.com/classes-and-teachers/
+### Bangkok (Thailand)
+
+- Cake at Studio Zoom. Studio Zoom lists Heels classes with Cake, whose official biography describes a jazz and contemporary dance background. Source: https://zoomstudio.asia/classes
+### Kuala Lumpur (Malaysia)
+
+- Ice Joo at 9’s Moves Dance Academy. The academy’s official booking system lists Heels Choreography with Ice Joo. Consult the current timetable. Source: https://9smoves.auau.asia/en/services/class/aada6def-9202-4278-af03-9c11b19bb992
+### Metro Manila (Philippines)
+
+- Joe Abuda at The Addlib Dance Studio. The Addlib Dance Studio lists Joe Abuda for RUSH／KITTY GIRLS／STRIPPED in its Heels Camp. Confirm camp and regular-class dates, levels and availability separately with the studio. Source: https://www.instagram.com/joeabuda/ Instagram: https://www.instagram.com/joeabuda/
+- Qamille Jacinto at The Addlib Dance Studio. The Addlib Dance Studio lists Qamille Jacinto for NYMPH in its Heels Camp. Confirm camp and regular-class dates, levels and availability separately with the studio. Source: https://www.instagram.com/qamillejacinto/ Instagram: https://www.instagram.com/qamillejacinto/
+### Osaka (Japan)
+
+- Miiii.co at PLUS-CULTURE. PLUS-CULTURE in Umeda, Osaka, announced a new beginner Heels class with Miiii.co for December and lists a December 2 trial. Check the official schedule before booking. Source: https://www.instagram.com/miiii.co_nanen/ Instagram: https://www.instagram.com/miiii.co_nanen/
+### Seoul (South Korea)
+
+- JUDY at PIA Dance Academy. A PIA Heels instructor. The programme covers balance, walks and choreography from beginner to lower-intermediate level. Source: https://piadance.com/heels-class/
+- JAYME at PIA Dance Academy. A PIA Heels instructor. The programme emphasises body lines and performance; check with the academy for current arrangements. Source: https://piadance.com/heels-class/
+### Singapore
+
+- Poca at Converge Studios. Listed in Converge’s official Heels faculty directory. Check the studio for current levels and schedules. Source: https://www.instagram.com/poca_pocaxie/ Instagram: https://www.instagram.com/poca_pocaxie/
+- EJ at Converge Studios. Listed in Converge’s official Heels faculty directory. Contact the studio for current classes. Source: https://www.convergestudios.sg/category/heels
+### Taipei (Taiwan)
+
+- Angie Chen 小桃 at A_Space. A_Space lists a Heels foundations series with posture, walks, technique drills and short choreography. Source: https://www.instagram.com/angiea_space/ Instagram: https://www.instagram.com/angiea_space/
+- 宋靜 Jin at DANCE SOUL 舞魂. A DANCE SOUL Heels instructor, with Heels classes listed on the official timetable. Check the latest schedule to book. Source: https://www.dancesoul.com.tw/dance-timetable/
+- 姿昀 TZUYUN at DANCE SOUL 舞魂. A resident DANCE SOUL instructor teaching Jazz Funk and Heels. Consult the official timetable for current classes. Source: https://www.dancesoul.com.tw/dance-timetable/
+- 陳鈺翔 Yu Hsiang Chen at Independent / IDOL STUDIO guest workshop. Taiwanese dancer and teacher of Heels, Jazz Funk and Chair Dance. Previously hosted a guest workshop at Hong Kong’s IDOL STUDIO; this source is not a current booking announcement. Source: https://www.instagram.com/yu_hsiangchen/ Instagram: https://www.instagram.com/yu_hsiangchen/
+### Tokyo (Japan)
+
+- BETTY at DANCEWORKS. A HEEL instructor at DANCEWORKS in Shibuya. See the studio profile for class and timetable links. Source: https://www.instagram.com/betty00326/ Instagram: https://www.instagram.com/betty00326/
+- AOI ESASHI at DANCEWORKS. Previously taught a guest Heels class at DANCEWORKS covering foundations and choreography. Check for new dates. Source: https://www.instagram.com/potafunk/ Instagram: https://www.instagram.com/potafunk/
+- Zhenya Mikhalitsyna (Evgenia) at YODA Studio. Teaches YODA Studio's Tokyo High Heels class. The class page says complete beginners are welcome. Source: https://www.instagram.com/negaonegina/ Instagram: https://www.instagram.com/negaonegina/
+- Mitsuki at En Dance Studio. Teaches regular JAZZ FUNK/HEELS at En Dance Studio’s Scramble branch in Shibuya. Check the official timetable for the week you plan to attend. Source: https://www.instagram.com/mitsuki_betty/ Instagram: https://www.instagram.com/mitsuki_betty/
+- MAYU KOMORI at DANCEWORKS. Teaches a regular Heels class at DANCEWORKS in Shibuya, Tokyo. The studio profile lists Wednesday classes and trial booking links. Check the current timetable before booking. Source: https://www.instagram.com/ma_yu_komori/ Instagram: https://www.instagram.com/ma_yu_komori/
+- Miu Ide at DANCEWORKS. Taught a New Year Heels workshop at DANCEWORKS in Shibuya, Tokyo, on January 3, 2020. The link is an archive of that past event. Source: https://www.instagram.com/miuide/ Instagram: https://www.instagram.com/miuide/
+
+## First class guide
+
+The guide answers practical questions before a first Heels class: what to wear, whether to buy heels first, borrowing shoes, heel height, floorwork, knee pads, brands, outfits, who can join, filming, Heels dance compared with Pole Heels, the shape of a class, arrival time, going alone, full classes and cancellations, drop-in classes compared with a multiweek course, and what to confirm before booking.
+
+- English: https://heels-atlas-asia.pages.dev/first-class/
+- Traditional Chinese: https://heels-atlas-asia.pages.dev/zh-hant/first-class/
+- Simplified Chinese: https://heels-atlas-asia.pages.dev/zh-hans/first-class/

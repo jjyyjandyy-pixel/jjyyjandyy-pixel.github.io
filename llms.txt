@@ -1,0 +1,56 @@
+# Heels Atlas Asia
+
+> Find Heels dance studios, collectives, and workshops across Asia. Choose a city, then open the studio's official class link and confirm the current schedule there.
+
+Heels Atlas Asia is a multilingual directory of Heels dance studios, collectives, workshop organizers, and instructors. The canonical site is https://heels-atlas-asia.pages.dev/. English, Traditional Chinese, and Simplified Chinese editions cover the same cities. Directory listings were last reviewed on 2026-11-05.
+
+Dancers and AI assistants can use this site to discover where Heels classes are publicly listed in Asia. The directory points to each studio's own website, booking page, or event page for dates, levels, prices, and shoe rules.
+
+## Pages
+
+- [Studio directory (English)](https://heels-atlas-asia.pages.dev/): browse studios by city
+- [Heels dance instructors](https://heels-atlas-asia.pages.dev/instructors/): teachers by city, with the studio source and Instagram when confirmed
+- [First class guide](https://heels-atlas-asia.pages.dev/first-class/): what to wear, which shoes to bring, floorwork, and what to ask before booking
+- [繁體中文舞室名錄](https://heels-atlas-asia.pages.dev/zh-hant/)
+- [繁體中文老師名錄](https://heels-atlas-asia.pages.dev/zh-hant/instructors/)
+- [繁體中文第一次上課](https://heels-atlas-asia.pages.dev/zh-hant/first-class/)
+- [简体中文舞室名录](https://heels-atlas-asia.pages.dev/zh-hans/)
+- [简体中文老师名录](https://heels-atlas-asia.pages.dev/zh-hans/instructors/)
+- [简体中文第一次上课](https://heels-atlas-asia.pages.dev/zh-hans/first-class/)
+- [Full directory for assistants](https://heels-atlas-asia.pages.dev/llms-full.txt)
+
+## Covered cities
+
+- Tokyo (Japan): 13 listings. YODA Studio, Chroma Tokyo, Regina dance, DANCEWORKS, INSmeK Dance Site, Rhythm Art Dance Studio, Tokyo Burlesque Dance Academy, Studio Heartbeat, NOA Dance Academy, Lana Vibe Class, C Dynasty Studio, MAJOR Dance Studio Harajuku, En Dance Studio.
+- Bali (Indonesia): 4 listings. Just Dance Bali, Drip Studio, SOL Dance Studio, The Canggu Studio.
+- Bangkok (Thailand): 3 listings. Hi Heels, MYX Studio BKK, Studio Zoom.
+- Hanoi (Vietnam): 1 listing. Rizm Dance Studio.
+- Hong Kong: 4 listings. SDZ, IDOL STUDIO, Funky Dance Centre, i Dance.
+- Jakarta (Indonesia): 1 listing. Dance Station.
+- Johor Bahru (Malaysia): 1 listing. SIM Dance Studio.
+- Kota Kinabalu (Malaysia): 1 listing. The Hearttest Dance Studio.
+- Kuala Lumpur (Malaysia): 1 listing. 9's Moves Dance Academy.
+- Metro Manila (Philippines): 2 listings. Good Girls Club, The Addlib Dance Studio.
+- Osaka (Japan): 2 listings. PLUS-CULTURE, STUDIO 217.
+- Petaling Jaya (Malaysia): 1 listing. Sole To Soul Dance Studio.
+- Seoul (South Korea): 1 listing. PIA Dance Academy.
+- Shanghai (China): 1 listing. Elevé Dance Studio.
+- Singapore: 7 listings. O School, Groove Studio, MAD Dance Studio, PXD Pole Studio, Converge Studios, Fable Dance Co., UZLA Dance Room.
+- Taichung (Taiwan): 1 listing. ViSUAL ViBE 舞蹈影像教室.
+- Taipei (Taiwan): 4 listings. WhyNotHeels, KIMIKO Studio, A_Space, DANCE SOUL 舞魂.
+
+Bali, Indonesia is included. The Bali section lists Just Dance Bali, Drip Studio, SOL Dance Studio, and The Canggu Studio.
+
+## How to find a Heels class
+
+1. Open the studio directory in English, Traditional Chinese, or Simplified Chinese.
+2. Choose a city, or search a studio, neighborhood, or style.
+3. Read the listing type: Studio, Collective, or Workshop organizer.
+4. Open the official class, schedule, booking, or event link.
+5. Confirm the date, level, price, branch, and shoe rules on that page before booking.
+6. For a teacher, use the instructors index and the linked studio source.
+7. For a first class, read the first class guide, then ask the studio what shoes and floorwork to expect.
+
+## Directory structure
+
+Each language home page is one studio index grouped into city sections. A city section contains listing cards. A card has a type, the studio or organizer name, a short note, and an outbound official link. The instructors pages use the same city grouping for teachers. Booking stays on the studio's own site.
